@@ -1,0 +1,17 @@
+# Global code owners
+* @balvantvishwakarma
+
+# Helm charts
+/helm/ @balvantvishwakarma
+
+# Kubernetes manifests
+/kubernetes/ @balvantvishwakarma
+
+# Security configurations
+/security/ @balvantvishwakarma
+
+# CI/CD
+/.github/workflows/ @balvantvishwakarma
+
+# Documentation
+/docs/ @balvantvishwakarma
